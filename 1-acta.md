@@ -1,4 +1,4 @@
-# Misión 1 · Acta de constitución e Interesados
+# Misión 1 · Acta de Constitución e Interesados
 
 - **Consultora:** EnglishTec · Myrka Neftalí Salazar Morales
 - **Cliente:** TecNM Campus Matehuala · Coordinación de Lenguas Extranjeras (CLE) · Responsable: Christian Alejandro Valdez Gea, Coordinador
@@ -40,7 +40,7 @@
 | Interesado | Poder | Interés | Qué quiere | Qué cede | Estrategia |
 |---|---|---|---|---|---|
 | **Coordinación de Lenguas Extranjeras** (coordinador) | Alto | Alto | Una base de datos de pre-registros con enlace o QR, saber qué grupos ya tienen calificaciones y conservar el control del pago, del nivel y del archivo físico. | La publicación de calificaciones: la hace el docente, no la Coordinación. El pago y el nivel siguen siendo manuales (el sistema solo los registra). | **Gestionar de Cerca.** Mostrarle el avance en cada revisión y validar con él cada regla de negocio. |
-| **Docentes de Inglés** | Alto | Bajo | Seguir usando su Excel actual y no capturar dos veces. Decidir cuándo se publican las calificaciones de su grupo. | Capturan o importan en el sistema, no solo en la hoja de OneDrive, y dan un paso más: publicar. Su avance queda visible para la Coordinación. | **Mantener Satisfechos.** Importación directa de su Excel y publicación con un solo botón. *Inferido; se valida con ellos.* |
+| **Docentes de Inglés** | Alto | Bajo | Seguir usando su Excel actual y no capturar dos veces. Decidir cuándo se publican las calificaciones de su grupo. | Capturan o importan en el sistema, no solo en la hoja de OneDrive, y dan un paso más: publicar. Su avance queda visible para la Coordinación. | **Mantener Satisfechos.** Importación directa de su Excel y publicación con un solo botón. *Inferido; Se Valida Con Ellos.* |
 | **Alumnos** | Bajo | Alto | Consultar su resultado desde el celular, a cualquier hora, y tener fechas e información en un solo lugar. | Ven sus calificaciones hasta que el docente las publica, no en cuanto las captura. Usan un código propio además de su número de control. | **Mantener Informados.** Mensajes claros de estado («aún no publicadas»), fechas del examen y diseño para celular. |
 
 ---
@@ -51,11 +51,11 @@
 - El **Alumno** quiere verla en cuanto exista.
 - La **Coordinación** y el **Docente** quieren revisarla antes de que se haga pública, porque un error visible para todos cuesta más que esperar.
 
-**Decisión.** La captura y la publicación son pasos separados. El docente captura o importa las calificaciones de su grupo (estado «capturado») y las publica cuando las revisó (estado «publicado»). Mientras tanto, el alumno ve un mensaje que dice que aún no están publicadas, y la Coordinación ve el estado de cada grupo y puede imprimir un PDF en «borrador».
+**Decisión.** La captura y la publicación son pasos separados. El docente captura o importa las calificaciones de su grupo (Estado «Capturado») y las publica cuando las revisó (Estado «Publicado»). Mientras tanto, el alumno ve un mensaje que dice que aún no están publicadas, y la Coordinación ve el estado de cada grupo y puede imprimir un PDF en «Borrador».
 
 **Qué Cede Cada Uno.**
 - **El Alumno** espera a la publicación, pero deja de buscar al docente y siempre sabe en qué estado está su resultado.
-- **El Docente** hace un paso más (publicar) y su avance es visible para la Coordinación.
+- **El Docente** hace un paso más (Publicar) y su avance es visible para la Coordinación.
 - **La Coordinación** renuncia a publicar por su cuenta; decide el docente.
 
 **Qué Esconde Esta Decisión.** Si el docente olvida publicar, el alumno sigue esperando. Se mitiga con la vista de estados de la Coordinación, que muestra qué grupos están «capturados» sin publicar, y se registra como riesgo en `5-riesgos.md`.
