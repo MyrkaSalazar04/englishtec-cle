@@ -1,9 +1,9 @@
 # EnglishTec · Pre-Registro y Consulta de Calificaciones
 
-- **Empresa consultora:** EnglishTec · Software Para Instituciones Educativas
+- **Empresa Consultora:** EnglishTec · Software Para Instituciones Educativas
 - **Cliente:** TecNM Campus Matehuala · Coordinación de Lenguas Extranjeras (CLE)
-- **Consultora responsable:** Myrka Neftalí Salazar Morales (Proyecto Individual)
-- **Video de demostración:** Pendiente (Se Agregará Aquí)
+- **Consultora Responsable:** Myrka Neftalí Salazar Morales (Proyecto Individual)
+- **Video de Demostración:** Pendiente (Se Agregará Aquí)
 
 ## Los 3 Procesos
 1. **Pre-registro:** El alumno se inscribe o reinscribe desde su celular con un QR o enlace y recibe su folio y su código.
@@ -16,8 +16,8 @@
 ## Cuentas De Demostración
 - **Coordinación:** `coordinacion` / `Coord-2026`
 - **Docentes:** `docente1` a `docente5` / `Docente-2026` (cada uno atiende los grupos A y B de su nivel)
-- **Alumno aprobado:** Control `20000001`, Código `GQ49-6RAF`
-- **Alumno reprobado:** Control `20000004`, Código `39H5-93S4`
+- **Alumno Aprobado:** Control `20000001`, Código `GQ49-6RAF`
+- **Alumno Reprobado:** Control `20000004`, Código `39H5-93S4`
 
 ## Documentos Del Proyecto
 [1-acta.md](1-acta.md) · [2-alcance.md](2-alcance.md)
