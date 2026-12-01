@@ -3,7 +3,7 @@
 - **Proyecto:** Automatización de La Gestión de Calificaciones y Pre-Registro de La Coordinación de Lenguas Extranjeras (CLE), TecNM Matehuala
 - **Consultora:** Myrka Neftalí Salazar Morales (EnglishTec)
 - **Fecha de Consulta de Fuentes:** 1 de Diciembre de 2026
-- **Datos del Sistema:** solo Simulados
+- **Datos del Sistema:** Solo Simulados
 
 ---
 
