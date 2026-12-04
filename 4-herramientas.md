@@ -11,15 +11,15 @@
 
 Se evaluaron cinco formas de automatizar los tres procesos (pre-registro, captura y publicación de calificaciones, consulta del alumno). Los requisitos que condicionan la elección vienen de [2-alcance.md](2-alcance.md): tres roles con permisos distintos (RF de coordinación, docente y alumno), calificación en borrador o publicada, regla de aprobación de 70 con promedio de cuatro unidades, importación desde Excel, constancia en PDF y protección de datos del alumno.
 
-- **A. Web Propia en Render** (Flask + SQLite, código en GitHub). Es Lo Que Ya Funciona.
-- **B. Microsoft Forms + Excel.** Formulario para el pre-registro y Libro de Excel Para Las Calificaciones.
-- **C. Google Forms + Sheets + Apps Script.** Lo Mismo Con Herramientas de Google y Scripts Para La Lógica.
-- **D. Airtable.** Base de Datos con Formularios y Vistas Por Usuario.
-- **E. Power Apps.** Aplicación de Bajo Código de Microsoft.
+- **A. Web Propia en Render** (Flask + SQLite, código en GitHub). Es lo que ya funciona.
+- **B. Microsoft Forms + Excel.** Formulario para el pre-registro y libro de Excel para las calificaciones.
+- **C. Google Forms + Sheets + Apps Script.** Lo mismo con herramientas de Google y scripts para la lógica.
+- **D. Airtable.** Base de datos con formularios y vistas por usuario.
+- **E. Power Apps.** Aplicación de bajo código de Microsoft.
 
 ### Datos Verificados de Cada Opción
 
-| Opción | Dato relevante | Fuente (Consultada 1-dic-2026) |
+| Opción | Dato Relevante | Fuente (Consultada 1-dic-2026) |
 |---|---|---|
 | A. Render | Plan gratuito: 750 horas de instancia al mes; se apaga tras 15 min sin tráfico y tarda cerca de 1 min en despertar; el sistema de archivos es efímero (los cambios locales se pierden al reiniciar o redesplegar) y no admite discos persistentes | [Render, Free](https://render.com/docs/free) |
 | C. Google Apps Script | Cuenta gmail.com: 6 min por ejecución, 90 min diarios de disparadores, 100 destinatarios de correo al día | [Google, Apps Script quotas](https://developers.google.com/apps-script/guides/services/quotas?hl=en) |
@@ -27,13 +27,13 @@ Se evaluaron cinco formas de automatizar los tres procesos (pre-registro, captur
 | E. Power Apps | Plan Premium: USD 20 por usuario al mes pagado anualmente; para usar las apps en producción cada usuario necesita licencia; el plan Developer es gratuito pero solo para construir y probar | [Microsoft, Power Apps pricing](https://www.microsoft.com/en-us/power-platform/products/power-apps/pricing) |
 | B. Microsoft Forms + Excel | La licencia gratuita Office 365 A1 para instituciones educativas incluye Word, Excel, PowerPoint y Teams; la página oficial no menciona Forms, por lo que su disponibilidad depende de cada institución. Se evalúa suponiendo que sí está disponible (el caso más favorable para esta opción) | [Microsoft, preguntas frecuentes de educación](https://www.microsoft.com/es-mx/education/products/frequently-asked-questions) |
 
-> Los criterios cualitativos (fidelidad, seguridad, mantenimiento) son **Juicio de La Consultora**, no un dato de las fuentes. Aun suponiendo el caso más favorable para B, el resultado no cambia: su limitación es de lógica (roles y publicación), no de licencia.
+> Los criterios cualitativos (fidelidad, seguridad, mantenimiento) son **juicio de la consultora**, no un dato de las fuentes. Aun suponiendo el caso más favorable para B, el resultado no cambia: su limitación es de lógica (roles y publicación), no de licencia.
 
 ---
 
 ## 2. Matriz de Decisión Ponderada
 
-Escala de 1 (malo) a 5 (muy bueno). La puntuación final está sobre 100: suma de peso × calificación, entre 5.
+Escala de 1 (malo) a 5 (muy bueno). La Puntuación Final Está Sobre 100: Suma de Peso X Calificación, Entre 5.
 
 | Criterio | Peso | A. Web propia | B. Forms + Excel | C. Google + Script | D. Airtable | E. Power Apps |
 |---|---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Escala de 1 (malo) a 5 (muy bueno). La puntuación final está sobre 100: suma d
 | Límites de escala (100 alumnos, 10 grupos, carga simultánea) | 15 | 3 | 3 | 3 | 2 | 4 |
 | Mantenimiento por personal del Tec | 15 | 3 | 4 | 3 | 4 | 3 |
 | Portabilidad (sin atarse a un proveedor o licencia) | 10 | 5 | 3 | 3 | 2 | 1 |
-| **Total (Sobre 100)** | **100** | **81** | **57** | **57** | **55** | **62** |
+| **Total (sobre 100)** | **100** | **81** | **57** | **57** | **55** | **62** |
 
 **Resultado:** gana la opción A con 81 puntos; la segunda es Power Apps con 62.
 
@@ -56,9 +56,9 @@ Escala de 1 (malo) a 5 (muy bueno). La puntuación final está sobre 100: suma d
 
 ---
 
-## 3. Ficha del Stack
+## 3. Ficha del stack
 
-Versiones Tomadas del Registro de Despliegue En Render (Instalación del 26-nov-2026, commit `83cb90d`).
+Versiones tomadas del registro de despliegue en Render (instalación del 26-nov-2026, commit `83cb90d`).
 
 | Pieza | Tipo | Versión Exacta | Qué Hace Aquí | Alternativa Descartada |
 |---|---|---|---|---|
@@ -154,7 +154,7 @@ flowchart LR
 - **Qué Había Que Decidir:** configuración de gunicorn.
 - **Opciones:** varios workers, o un worker con varios hilos.
 - **Elección:** `--workers 1 --threads 8`.
-- **Consecuencia:** evita conflictos de escritura entre procesos sobre SQLite y cabe en los 512 MB del plan gratuito. Limita la concurrencia; la prueba de carga (issue 5.5) medirá si alcanza para 100 usuarios.
+- **Consecuencia:** evita conflictos de escritura entre procesos sobre SQLite y cabe en los 512 MB del plan gratuito. Limita la concurrencia: la prueba de carga del 3-dic-2026 con 100 usuarios simultáneos dio todas las respuestas correctas, pero con p95 de 25 a 30 s contra la meta de 3 s (ver [pruebas/resultado_carga.md](pruebas/resultado_carga.md)). Se acepta como límite del plan gratuito.
 
 ### D6 · Dónde Viven Los Secretos
 - **Qué Había Que Decidir:** cómo guardar la clave de sesión y las opciones de seguridad.
