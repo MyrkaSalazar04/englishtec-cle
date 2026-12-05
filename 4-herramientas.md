@@ -136,7 +136,7 @@ flowchart LR
 - **Qué Había Que Decidir:** base de datos para alumnos, pagos y calificaciones.
 - **Opciones:** SQLite en archivo, PostgreSQL en Render, hojas de cálculo.
 - **Elección:** SQLite para el prototipo.
-- **Consecuencia:** no requiere instalar ni pagar nada y es suficiente para 100 alumnos simulados. Pero en el plan gratuito de Render el archivo se pierde al reiniciar (fuente: Render, Free). **Para Operar de Verdad Se Recomienda Pasar Al Plan de Pago de Render:** servicio web desde USD 7 al mes (512 MB) más disco persistente a USD 0.25 por GB al mes, o PostgreSQL desde USD 6 al mes (fuente: [Render, precios](https://render.com/pricing.md), consultada 1-dic-2026). Con un disco de 1 GB el costo aproximado es de USD 7.25 al mes, muy por debajo del tope de operación propuesto de USD 150 al mes. El sistema ya ofrece descargar una copia de respaldo.
+- **Consecuencia:** no requiere instalar ni pagar nada y es suficiente para 100 alumnos simulados. Pero en el plan gratuito de Render el archivo se pierde al reiniciar (fuente: Render, Free). **Para Operar de Verdad Se Recomienda Pasar Al Plan de Pago de Render:** servicio web desde USD 7 al mes (512 MB) más disco persistente a USD 0.25 por GB al mes, o PostgreSQL desde USD 6 al mes (fuente: [Render, precios](https://render.com/pricing.md), consultada 1-dic-2026). Con un disco de 1 GB el costo aproximado es de USD 7.25 al mes, muy por debajo del tope de operación propuesto de $150 MXN al mes. El sistema ya ofrece descargar una copia de respaldo.
 
 ### D3 · Cómo Entra El Alumno
 - **Qué Había Que Decidir:** forma de identificar al alumno sin exponer calificaciones ajenas.
