@@ -3,7 +3,7 @@
 - **Empresa Consultora:** EnglishTec · Software Para Instituciones Educativas
 - **Cliente:** TecNM Campus Matehuala · Coordinación de Lenguas Extranjeras (CLE)
 - **Consultora Responsable:** Myrka Neftalí Salazar Morales (Proyecto Individual)
-- **Video de Demostración:** [Ver Video (4 min)]: (https://drive.google.com/file/d/1woHdf8FdEIEE0_IbPgjpUHpvoqp7OBNu/view?usp=sharing)
+- **Video de Demostración:** Ver Video (4 min): https://drive.google.com/file/d/1woHdf8FdEIEE0_IbPgjpUHpvoqp7OBNu/view?usp=sharing
 
 ## Los 3 Procesos
 1. **Pre-registro:** El alumno se inscribe o reinscribe desde su celular con un QR o enlace y recibe su folio y su código.
