@@ -20,6 +20,6 @@
 - **Alumno Reprobado:** Control `20000004`, Código `39H5-93S4`
 
 ## Documentos Del Proyecto
-[1-acta.md](1-acta.md) · [2-alcance.md](2-alcance.md)
+[1-acta.md](1-acta.md) · [2-alcance.md](2-alcance.md) · [3-cronograma.md](3-cronograma.md) · [4-herramientas.md](4-herramientas.md) · [5-riesgos.md](5-riesgos.md) · [6-control.md](6-control.md) · [7-flujo (carpeta)](flujo/) · [8-cierre.md](8-cierre.md) · [pruebas (carpeta)](pruebas/)
 
 Código: Flask y SQLite. Para correrlo local: `pip install -r requirements.txt` y luego `python app.py`.
