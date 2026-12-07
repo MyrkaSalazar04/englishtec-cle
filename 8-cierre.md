@@ -149,13 +149,13 @@ La línea base («antes») sale del libro de la Entrega 3 y de la entrevista al 
 
 | Concepto | Horas | MXN |
 |---|---|---|
-| Construcción (BAC de 3-cronograma.md, 57.58 h × $93.75) | 57.58 | $5,398.44 |
-| Gestión del proyecto registrada al 3-dic (6-control.md) | 5.0 | $468.75 |
-| **Costo de Construcción** | **62.58** | **$5,867.19** |
+| Construcción, horas reales de [6-control.md](6-control.md) (47.08 reconstruidas + 3.0 estimadas de 5.5, 5.4 y 6.3), × $93.75 | 50.08 | $4,695.00 |
+| Gestión del proyecto al 6-dic (6-control.md, estimada) | 17.0 | $1,593.75 |
+| **Costo de Construcción** | **67.08** | **$6,288.75** |
 | Operación real durante 12 meses (12 × $143.02) | | $1,716.23 |
-| **Costo del Primer Año** | | **$7,583.42** |
+| **Costo del Primer Año** | | **$8,004.98** |
 
-Las horas finales se actualizan al cerrar el proyecto; las de gestión siguen sumando (8-cierre.md, video, entrega).
+Las horas de construcción salen de lo registrado, no del presupuesto (BAC de 57.58 h). Las horas del 7-dic no están incluidas.
 
 ### 3.2 Ahorro En Un Año
 
@@ -174,13 +174,13 @@ Supuestos, todos por confirmar con la Coordinación:
 
 ### 3.3 Resultado
 
-| | Escenario a | Escenario B |
+| | Escenario A | Escenario B |
 |---|---|---|
 | Ahorro al año | $1,368.75 | $28,743.75 |
-| Costo del primer año | $7,583.42 | $7,583.42 |
-| **Ganancia Neta del Primer Año** | **−$6,214.67** | **+$21,160.33** |
-| **ROI** (ganancia ÷ costo) | **−82 %** | **+279 %** |
-| **Meses Para Recuperar La Construcción** | **No Se Recupera** (el ahorro mensual de $114.06 es menor que los $143.02 de operación) | **2.6 Meses** ($5,867.19 ÷ $2,252.29 de ahorro neto al mes, sin contar el costo de construcción) |
+| Costo del primer año | $8,004.98 | $8,004.98 |
+| **Ganancia Neta del Primer Año** | **−$6,636.23** | **+$20,738.77** |
+| **ROI** (ganancia ÷ costo) | **−83 %** | **+259 %** |
+| **Meses Para Recuperar La Construcción** | **No Se Recupera** (el ahorro mensual de $114.06 es menor que los $143.02 de operación) | **2.8 Meses** ($6,288.75 ÷ $2,252.29 de ahorro neto al mes, sin contar el costo de construcción) |
 
 **Lectura Honesta.** El resultado depende de si el tiempo de los alumnos cuenta como ahorro. Para el presupuesto de la Coordinación no es dinero que salga de su bolsillo, así que el escenario A es el más cercano a un ahorro en efectivo, y ahí el sistema **No Se Paga Solo**: en operación real cuesta más de lo que ahorra en tiempo de captura. Lo que sí cambia es el servicio: menos filas y menos papel para el alumno, sin duplicados, y calificaciones que se consultan sin preguntar. La decisión de operarlo con el costo de $143.02 al mes es del coordinador. Con el plan gratuito el costo es $0, pero los datos se pierden al reiniciar.
 
@@ -191,7 +191,7 @@ Supuestos, todos por confirmar con la Coordinación:
 ### 4.1 Lo Que Estimé Mal y Por Qué
 
 - **No Registré Las Horas Mientras Construía.** Las horas reales de los 21 paquetes construidos (47.08 h) son **Reconstruidas**, y por eso son iguales a lo estimado. Con eso el CPI de esa parte no mide eficiencia (nota de honestidad de [6-control.md](6-control.md)). Lo que sí aprendí es que no sé cuánto me tardó cada paquete.
-- **Las Horas De Gestión No Estaban En El Presupuesto.** La EDT cubría solo la construcción (57.58 h). Los documentos del libro suman 5.0 h al 3-dic (**8.7 % del BAC**, $468.75), y siguen creciendo hasta la entrega. Un proyecto de este tipo debe presupuestar una reserva de gestión (documentos, revisiones, video).
+- **Las Horas De Gestión No Estaban En El Presupuesto.** La EDT cubría solo la construcción (57.58 h). Los documentos del libro suman unas 17.0 h al 6-dic (**29.5 % del BAC**, $1,593.75), estimadas a partir de las 2 a 4 horas diarias que indica la consultora. Un proyecto de este tipo debe presupuestar una reserva de gestión (documentos, revisiones, video).
 - **La Prueba de Carga (5.5):** estimada en 2.17 h, registrada en 1.0 h (también estimada). Tardó menos porque el trabajo difícil no fue correr la prueba, sino entender por qué falló la primera vez.
 - **El Atraso de 1 y 2 de Diciembre (SPI 0.96)** fue por una causa simple: ese día se usó en otro documento. El plan no tenía holgura.
 
