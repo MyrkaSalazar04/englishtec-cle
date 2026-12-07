@@ -3,9 +3,9 @@
 - **Proyecto:** Automatización De La Gestión De Calificaciones Y Pre-Registro De La CLE, Tecnm Matehuala
 - **Consultora:** Myrka Neftalí Salazar Morales (Englishtec)
 - **Tablero:** Github Projects Del Proyecto (Un Issue Por Paquete De La EDT, Con Responsable, Estimación E Hito)
-- **Última Actualización:** 3 De Diciembre De 2026
+- **Última Actualización:** 7 De Diciembre De 2026
 
-> **Nota de Honestidad.** Los 21 paquetes construidos se terminaron antes de que existiera este control, y no se registraron sus horas en su momento. Sus horas reales están **Reconstruidas** (ver [3-cronograma.md](3-cronograma.md)), así que el CPI de esa parte no mide eficiencia. El control real empieza con los paquetes pendientes (5.4, 5.5 y 6.3), cuyas horas sí se registran al momento. Las horas de gestión (documentos del libro) sí son reales y están declaradas por la consultora.
+> **Nota de Honestidad.** Los 21 paquetes construidos se terminaron antes de que existiera este control, y no se registraron sus horas en su momento. Sus horas reales están **Reconstruidas** (ver [3-cronograma.md](3-cronograma.md)), así que el CPI de esa parte no mide eficiencia. El control real empieza con los paquetes pendientes (5.4, 5.5 y 6.3), cuyas horas se registran al cerrar cada issue (son estimadas por la consultora). Las horas de gestión (documentos del libro) sí son reales y están declaradas por la consultora.
 
 ---
 
@@ -16,7 +16,7 @@ Se usa el valor ganado **Medido En Horas**, con la base de la EDT.
 - **BAC (Presupuesto Total):** 57.58 horas = $5,398.44 MXN a $93.75 por hora (ver sección 4 de 3-cronograma.md).
 - **VP (Valor Planeado):** horas esperadas (E) de los paquetes que la línea base del Gantt ya tenía que haber terminado a esa fecha.
 - **VG (Valor Ganado):** horas esperadas (E) de los paquetes cuyo issue está **Cerrado** a esa fecha. Un paquete a medias vale 0.
-- **CR (Costo Real):** horas reales registradas en los issues (la de 5.5 es estimada a partir de las horas de los archivos, ver sección 3).
+- **CR (Costo Real):** horas reales registradas en los issues (las de 5.5, 5.4 y 6.3 son estimadas por la consultora, ver sección 3).
 - **SPI = VG / VP.** Menor que 1: va atrasado. **CPI = VG / CR.** Menor que 1: está costando más de lo estimado.
 - **EAC (Estimación Al Terminar) = BAC / CPI.**
 
@@ -30,8 +30,8 @@ Se usa el valor ganado **Medido En Horas**, con la base de la EDT.
 | Martes 1-dic (corte informativo) | 49.25 h | 47.08 h | 47.08 h | **0.96** | 1.00 | El paquete 5.5 (prueba de carga) estaba planeado para hoy y no se hizo porque el día se usó en 5-riesgos.md y `requirements.txt`. Se hace el 2-dic antes de la revisión |
 | Miércoles 2-dic (Revisión 1) | 49.25 h | 47.08 h | 47.08 h | **0.96** | 1.00 | No hubo sesión de revisión (el docente solo resolvió dudas); el corte se calcula igual. El atraso sigue siendo el paquete 5.5 |
 | Jueves 3-dic (cierre de 5.5) | 49.25 h | 49.25 h | 48.08 h | **1.00** | **1.02** | El paquete 5.5 se cerró con 2 días de retraso. Su resultado (no cumple la meta de tiempo) no afecta al valor ganado, que mide trabajo terminado, y se atiende en 5-riesgos.md (R-07) |
-| Viernes 4-dic (Revisión 2) | 54.42 h | Se calcula con los issues cerrados ese día | Se calcula con las horas registradas | VG / 54.42 | VG / CR | Se completa en la revisión |
-| Lunes 7-dic (Entrega) | 57.58 h | Se calcula con los issues cerrados ese día | Se calcula con las horas registradas | VG / 57.58 | VG / CR | Se completa en la entrega |
+| Viernes 4-dic (Revisión 2) | 54.42 h | 49.25 h | 48.08 h | **0.91** | **1.02** | El paquete 5.4 (pruebas y SUS) seguía abierto porque faltaban las respuestas de los participantes, y 6.3 (video) se cerró el 5-dic. El SPI es mayor que 0.90, así que no obliga a una acción, pero 5.4 y 6.3 se terminan antes de la entrega |
+| Lunes 7-dic (Entrega) | 57.58 h | 57.58 h | 50.08 h | **1.00** | **1.15** | Con 5.4 y 6.3 cerrados, está terminado todo lo planeado. El CPI de 1.15 no mide eficiencia: 47.08 h son reconstruidas, y en los 3 paquetes medidos (5.5, 5.4 y 6.3) se estimaron 10.51 h y se registraron 3.0 h |
 
 **Cómo Se Calcula El VP:** a la línea base de 47.08 h (21 paquetes terminados antes del 26 de noviembre) se suman 5.5 (2.17 h, termina el 1-dic), 5.4 (5.17 h, termina el 4-dic) y 6.3 (3.17 h, termina el 6-dic). Da 49.25 h el 2-dic, 54.42 h el 4-dic y 57.58 h el 7-dic.
 
@@ -46,8 +46,8 @@ Se usa el valor ganado **Medido En Horas**, con la base de la EDT.
 | Paquete | Estimado (E) | Hito | Horas Reales | Estado |
 |---|---|---|---|---|
 | 5.5 Prueba de carga | 2.17 h | Revisión 1 | **1.0 h** (estimada: archivo del script guardado a las 11:24 y segunda corrida a las 11:56 del 3-dic, durante la hora de clase, más el análisis del resultado) | **Cerrado el 3-dic** |
-| 5.4 Pruebas y prueba de usabilidad SUS | 5.17 h | Revisión 2 | Se registra al cerrar el issue | Abierto |
-| 6.3 Video de demostración | 3.17 h | Entrega | Se registra al cerrar el issue | Abierto |
+| 5.4 Pruebas y prueba de usabilidad SUS | 5.17 h | Revisión 2 | **1.0 h** (estimada por la consultora: preparar y aplicar la prueba con los 5 participantes y revisar sus respuestas) | **Cerrado el 7-dic** |
+| 6.3 Video de demostración | 3.17 h | Entrega | **1.0 h** (estimada: 3 grabaciones de 30, 10 y 4 min; subida a Drive y enlace en el README, unos 18 min) | **Cerrado el 5-dic** |
 
 ### Paquetes Construidos
 
@@ -62,9 +62,14 @@ Son los documentos del libro. No estaban presupuestados en la EDT, que cubre sol
 | Lunes 30-nov | Ajustes a 1-acta.md y README.md; elaboración de 3-cronograma.md y 4-herramientas.md | 2.5 (la consultora indica entre 2 y 3) |
 | Martes 1-dic | 5-riesgos.md y cambio de `requirements.txt` | 2.0 |
 | Miércoles 2-dic | Elaboración y subida de la carpeta `/flujo` (Misión 7) | 0.5 (estimada) |
-| **Total al 3-dic** | | **5.0 h = $468.75 MXN** |
+| **Subtotal al 2-dic** | | **5.0 h** |
+| Jueves 3-dic | Documentos del libro, tablero y preparación de la prueba de usabilidad (sin contar las horas de 5.5) | 3.0 (estimada; la consultora indica de 2 a 4 h diarias) |
+| Viernes 4-dic | Documentos del libro, tablero y prueba de usabilidad (sin contar las horas de 5.4) | 3.0 (estimada; de 2 a 4 h diarias) |
+| Sábado 5-dic | Documentos del libro y tablero (sin contar las horas del video, que están en 6.3) | 3.0 (estimada; de 2 a 4 h diarias) |
+| Domingo 6-dic | Documentos del libro y tablero | 3.0 (estimada; de 2 a 4 h diarias) |
+| **Total al 6-dic** | | **17.0 h = $1,593.75 MXN** (entre 13.0 y 21.0 h según el rango de 2 a 4 h diarias) |
 
-Estas horas se siguen sumando hasta la entrega (este archivo, el flujo, el video y 8-cierre.md) y se analizan en 8-cierre.md: el cronograma original no presupuestó la gestión del proyecto, y es una de las lecciones aprendidas.
+Las 17.0 h equivalen al 29.5 % del BAC (57.58 h). Las horas del 7-dic (entrega) no están incluidas. Se analizan en 8-cierre.md: el cronograma original no presupuestó la gestión del proyecto, y es una de las lecciones aprendidas.
 
 ---
 
